@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>坦克大战</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud">
+      <div class="hud-title">坦克大战</div>
+      <div class="hud-stats">
+        <span id="score">得分: 0</span>
+        <span id="lives">生命: 3</span>
+        <span id="level">关卡: 1</span>
+      </div>
+    </header>
+    <div class="canvas-wrap">
+      <canvas id="game" width="832" height="832" tabindex="0" role="img" aria-label="坦克大战游戏区域，点击后可用键盘操作"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 id="overlay-title">游戏结束</h2>
+          <p id="overlay-msg">按 Enter 或点击按钮重新开始</p>
+          <button type="button" id="btn-restart">重新开始</button>
+        </div>
+      </div>
+    </div>
+    <footer class="help">
+      先点击游戏画面获取焦点 · <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 · <kbd>空格</kbd> 或 <kbd>J</kbd> 射击 · <kbd>R</kbd> 失败后快速重开
+    </footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
